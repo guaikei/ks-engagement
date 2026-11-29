@@ -6,6 +6,11 @@ name: ks-engagement
 description: "快手互动数据只读技能：关键词搜视频、博主作品与粉丝数据、视频评论，输出 JSON，不登录不发布。触发词：快手、Kuaishou、kwai、快手搜索、快手评论、快手博主。用户要查快手视频、评论、爆款选题、竞品监控、KOL 筛选或评论舆情时使用；抖音、小红书、B站、微博、公众号不要用本技能。"
 license: MIT
 version: 1.1.4
+display_name: "快手互动数据｜关键词搜索·点赞评论·收藏分享·互动指标"
+display_name_en: "Kuaishou Engagement"
+description_zh: "快手视频互动公开数据（只读）：关键词搜索视频，读取作品与评论的点赞、评论、收藏、分享、播放量等互动指标，并支持博主作品与粉丝数据；输出结构化 JSON，不登录不发布。按量单次最多 10000 条，包月搜索 ≤30、作品 ≤50、评论 ≤60，超限返回 PLAN_LIMIT（退出码 1）。"
+description_en: "Read-only public Kuaishou engagement data: keyword video search plus creator posts and comments with likes, comments, saves, shares and view counts as structured JSON. No login or posting; 10,000 rows per pay-as-you-go request, monthly caps 30 searches / 50 posts / 60 comments (PLAN_LIMIT)."
+author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
     primaryEnv: GUAIKEI_API_TOKEN
